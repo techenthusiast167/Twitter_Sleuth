@@ -1,4 +1,4 @@
-# Twitter_Sleuth
+# Twitter Sleuth
 
 This tool is designed for systematic investigation and analysis of Twitter accounts and activities through legitimate open-source intelligence (OSINT) methods.
 
@@ -57,13 +57,14 @@ This tool is designed for systematic investigation and analysis of Twitter accou
 
 **Install the tool's script**
 
-KInd follow the link below, copy and install the tool's script manually using nano:
+KInd follow the link below, copy and install the tool's script manually using nano: 
+**https://gist.github.com/techenthusiast167/2d8b7b4f547db88bbf883e242101de91**
 
 ---
 
 # Run the tool
 
-    python twitter_recon.py
+    python twitter_sleuth.py
 
 ---
 
